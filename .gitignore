@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+chroma_db/
+dhenu_results.txt
+api_test_results.txt
+models.txt
+.DS_Store

@@ -1,0 +1,37 @@
+Sl. No. ,District Name,Insurance company,Total Application Acknowledged,Total claim initiated No. of proposals,Total claim initiated claim amount ,Total Claims settlement No.of Beneficiaries,Total Claims settlement  Claim amount,Total Claims pending No.of Beneficiaries,Total Claims pending Claim amount
+1,Chikkaballapur,AIC,27188,3113,186.02,3034,176.89,79,9.13
+2,Hasan,AIC,37214,23745,1564.95,23438,1545.73,307,19.23
+3,Haveri,AIC,133449,28909,3270.41,28070,3178.02,839,92.39
+4,Mandya,AIC,4324,3181,202.97,3122,197.6,59,5.37
+5,Shivamogga,AIC,20253,6271,281.24,6112,273.26,159,7.99
+6,Vijayapura,AIC,82891,61530,12444.21,59517,12154,2013,290.21
+,AIC Total,AIC,305319,126749,17949.8,123293,17525.49,3456,424.31
+7,Bagalkot,Bajaj Allianz GIC,28984,5486,1749.84,3974,1484.53,1512,265.3
+8,Bengaluru Rural,Bajaj Allianz GIC,1104,304,8.99,295,8.67,9,0.32
+9,ChamarajNagar,Bajaj Allianz GIC,15273,4199,158.55,4048,154.45,151,4.1
+10,Chikkamagaluru,Bajaj Allianz GIC,3806,978,73.76,915,71.94,63,1.82
+11,Gadag,Bajaj Allianz GIC,130929,52406,10247.13,47224,9903.05,5182,344.07
+12,UttarKannada,Bajaj Allianz GIC,84180,26000,1314.65,20175,1132.7,5825,181.95
+,Bajaj Allianz GIC Total,Bajaj Allianz GIC,264276,89373,13552.91,76631,12755.35,12742,797.56
+13,Dharwad,Bharthi AXA,104849,17509,6375.9,17509,6343.73,0,32.17
+14,Kodagu,Bharthi AXA,759,322,19.68,322,19.56,0,0.12
+15,Mysuru,Bharthi AXA,3099,485,39.98,485,39.97,0,0.01
+,Bharthi AXA Total,Bharthi AXA,108707,18316,6435.56,18316,6403.26,0,32.3
+16,Ballari,Future Generali ,18201,3350,359.71,3209,348.29,141,11.42
+17,Bengaluru Urban,Future Generali ,195,11,0.74,11,0.74,0,0
+18,Koppal,Future Generali ,94641,20302,1995.07,19529,1918.47,773,76.6
+19,Raichur,Future Generali ,58775,5290,856.15,4809,758.98,481,97.17
+20,Tumakuru,Future Generali ,85922,8023,296.87,7763,288.4,260,8.47
+21,Udupi,Future Generali ,2386,850,6.48,840,6.47,10,0.01
+,Future Generali India Insurance Company Total,Future Generali ,260120,37826,3515.03,36161,3321.36,1665,193.67
+22,Belagavi,Universal Sompo GIC,30179,4111,392.74,3933,374.01,178,18.73
+23,Bidar,Universal Sompo GIC,209348,80830,5910.26,75700,5830.77,5130,79.49
+24,Chitradurga,Universal Sompo GIC,97362,10571,1323.31,10383,1299.09,188,24.22
+25,DakshinaKannada,Universal Sompo GIC,582,271,7.52,269,7.42,2,0.1
+26,Davangere,Universal Sompo GIC,16985,3393,490.82,3008,394.76,385,96.06
+27,Kalaburgi,Universal Sompo GIC,36226,9502,2090.13,8105,2035.59,1397,54.54
+28,Kolar,Universal Sompo GIC,4036,276,14.04,270,13.84,6,0.2
+29,Ramanagara,Universal Sompo GIC,719,155,4.78,151,4.7,4,0.08
+30,YADGIRI,Universal Sompo GIC,10923,2583,334.4,2329,302.32,254,32.08
+,Universal Sompo GIC Total,Universal Sompo GIC,406360,111692,10568,104148,10262.5,7544,305.5
+,Grand Total,,1344782,383956,52021.29,358549,50267.96,25407,1753.33

@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langchain==0.3.0
+langchain-community==0.3.0
+langchain-core==0.3.0
+langchain-text-splitters
+chromadb==0.4.15
+langchain-google-genai==2.0.0
+pypdf
+python-dotenv
+requests
+pydantic==1.10.13
+pydantic-settings
